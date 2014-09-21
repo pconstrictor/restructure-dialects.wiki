@@ -32,3 +32,10 @@ Lexicon’s S entries (lexicon is still SNW):
 
 ![S](https://github.com/pconstrictor/restructure-dialects/blob/master/doc/exampleS.png)
 
+Details about the logic used (these examples assume the macro was asked to produce 'SNW'):
+* variants ('SW', 'S', 'N') of an 'NW' main entry: the 'SW' variant wins. ('SW' is more complete than 'S'.)
+* variant ('N') of a 'W' main entry: the 'N' variant wins. (Since the control is 'SNW', not 'SWN'.)
+* variants ('SNW', 'S', 'SN') of an 'S' main entry: no change. ('SNW' is best, but the main entry is 'good enough'.)
+* variant ('S') of an unmarked main entry: no change. (We don't know enough.)
+
+

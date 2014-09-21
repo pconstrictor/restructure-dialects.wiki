@@ -1,7 +1,7 @@
 Welcome to the restructure-dialects wiki! To download, click here:
 https://github.com/pconstrictor/restructure-dialects/releases
 
-This is a plugin (or 'macro') for FLEx (FieldWorks Language Explorer) which enables a multi-dialect project to easily switch which dialect is the reference dialect (i.e. the one that is sorted by and gets the main entries). In other words, it allows a lexicon arranged around dialect A, with dialect B's wordforms as variants, to be re-arranged around dialect B, with dialect A's wordforms as variant.
+This is a plugin (or 'macro') for FLEx (FieldWorks Language Explorer) which enables a multi-dialect project to easily switch which dialect is the reference dialect (i.e. the one that is sorted by and gets the main entries). In other words, it allows a lexicon arranged around dialect A, with dialect B's wordforms as variants, to be re-arranged around dialect B, with dialect A's wordforms as variants.
 
 There are constraints on how you have to manage your project, the main ones being:
 - Put your dialect label in Summary Definition

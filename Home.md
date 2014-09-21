@@ -8,4 +8,25 @@ There are constraints on how you have to manage your project, the main ones bein
 
 In the Tools menu, click "Restructure dialectal variants" and a dialog will appear. In the examples below, the project was originally sorted/organized as "NSW", i.e. giving "N" priority, then "S", then "W". Then the user changed it to "SNW" using the macro.
 
+![Run macro](https://github.com/pconstrictor/restructure-dialects/blob/master/doc/FlexDialectsMacro.png)
+
+![Result](https://github.com/pconstrictor/restructure-dialects/blob/master/doc/FlexDialectsMacro2.png)
+
+Below are images of the 'before' and 'after', limited to a small subset of the database.
+
+Full lexicon (NSW):
+
+![NSW](https://github.com/pconstrictor/restructure-dialects/blob/master/doc/exampleNSW.png)
+
+After running the macro, it becomes... 
+
+Full Lexicon (SNW):
+
+![SNW](https://github.com/pconstrictor/restructure-dialects/blob/master/doc/exampleSNW.png)
+
+At that point, an S-only lexicon can also be published using FLEx’s built-in features alone. (Use filters and Bulk Edit List Choice to remove non-S entries from the main publication, and use Tools, Configure Dictionary to turn off the dialect labels.)
+
+Lexicon’s S entries (lexicon is still SNW):
+
+![S](https://github.com/pconstrictor/restructure-dialects/blob/master/doc/exampleS.png)
 

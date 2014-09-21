@@ -1,4 +1,5 @@
-Welcome to the restructure-dialects wiki!
+Welcome to the restructure-dialects wiki! To download, click here:
+https://github.com/pconstrictor/restructure-dialects/releases
 
 This is a plugin (or 'macro') for FLEx (FieldWorks Language Explorer) which enables a multi-dialect project to easily switch which dialect is the reference dialect (i.e. the one that is sorted by and gets the main entries).
 

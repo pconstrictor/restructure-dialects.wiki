@@ -10,7 +10,11 @@ There are constraints on how you have to manage your project, the main ones bein
 - Don't put anything other than Lexeme Form and Summary Definition into variants.
 - Not yet tested with interlinear (in the Texts and Words area). It should work ok as long as you link analyses directly to main entries and not to variants. Then, before publishing a given text in dialect B, make sure it doesn't use A's wordforms in the morpheme line, it may need to be sorted/organized by B (i.e. run the macro set to "BA").
 
-In the Tools menu, click "Restructure dialectal variants" and a dialog will appear. In the examples below, the project was originally sorted/organized as "NSW", i.e. giving the "N" dialect priority, then "S", then "W". Then the user changed it to "SNW" using the macro.
+Once the DLL is downloaded, unblocked, and copied into the FLEx folder, it should show up in the Tools menu:
+
+![Menu item](https://github.com/pconstrictor/restructure-dialects/blob/master/doc/FlexDialectsMacroMenu.png)
+
+Click "Restructure dialectal variants" and a dialog will appear. In the examples below, the project was originally sorted/organized as "NSW", i.e. giving the "N" dialect priority, then "S", then "W". Then the user changed it to "SNW" using the macro.
 
 ![Run macro](https://github.com/pconstrictor/restructure-dialects/blob/master/doc/FlexDialectsMacro.png)
 

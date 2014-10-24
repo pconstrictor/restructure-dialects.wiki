@@ -9,6 +9,7 @@ There are constraints on how you have to manage your project, the main ones bein
 - Put your dialect label in Summary Definition. (Necessary because in FLEx Dictionary Config few other fields can be included as a label on a link--a link to a main entry, variant, cross-reference, etc.)
 - Don't put anything other than Lexeme Form and Summary Definition into variants.
 - Not yet tested with interlinear (in the Texts and Words area). It should work ok as long as you link analyses directly to main entries and not to variants. Then, before publishing a given text in dialect B, make sure it doesn't use A's wordforms in the morpheme line, it may need to be sorted/organized by B (i.e. run the macro set to "BA").
+- Interlinear will always see all dialects.
 
 Once the DLL is downloaded, unblocked, and copied into the FLEx folder, it should show up in the Tools menu:
 
